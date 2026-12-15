@@ -1,0 +1,809 @@
+{
+  "version": 1,
+  "updated": 0,
+  "email": "2660906814@qq.com",
+  "github": "https://github.com/0207-hcy",
+  "resume": "./resume.pdf",
+  "board": [
+    "yida",
+    "video",
+    "xianyang",
+    "film",
+    "linkmind",
+    "chinamate"
+  ],
+  "works": [
+    {
+      "id": "yida",
+      "category": "product",
+      "zh": {
+        "title": "易搭 YIDA",
+        "subtitle": "用衣柜里已有的衣服搭一身",
+        "role": "产品发起人 · 产品设计与前端 UI",
+        "event": "「开元造物」西安 AI 黑客松",
+        "intro": "每天出门前，我最想解决的问题是，手边这些衣服，今天怎么搭？我发起了易搭，让穿搭推荐从每个人自己的衣柜开始。",
+        "sections": [
+          {
+            "heading": "一次给出四种选择",
+            "body": "我负责首页、玩法选择和搭配结果页，把五种玩法转换成同一套推荐条件。规则引擎每次配出四套，方便用户并排比较。"
+          },
+          {
+            "heading": "照片识别失败时",
+            "body": "我加了一步手动核对，用户可以自己修正衣物标签，继续搭配。我们交付了离线网页版，入围 AI 软件赛道。"
+          }
+        ],
+        "linkText": "在 GitHub 查看"
+      },
+      "en": {
+        "title": "YIDA",
+        "subtitle": "Outfits from clothes you already own",
+        "role": "Project initiator · Product & UI design",
+        "event": "Kaiyuan AI Hackathon · Xi’an",
+        "intro": "What can I wear today with the clothes I have? I started YIDA to answer that question using each person’s own wardrobe.",
+        "sections": [
+          {
+            "heading": "Four looks at a time",
+            "body": "I designed the home, mode selection and results screens. Five modes share one set of criteria so the rules engine can return four looks for comparison."
+          },
+          {
+            "heading": "When image recognition fails",
+            "body": "I added a manual check so people could correct clothing tags and keep going. We delivered an offline web demo and made the AI software shortlist."
+          }
+        ],
+        "linkText": "View on GitHub"
+      },
+      "link": "https://github.com/0207-hcy/yida-wardrobe",
+      "images": [
+        "work/wardrobe.jpg"
+      ],
+      "files": [],
+      "links": []
+    },
+    {
+      "id": "xianyang",
+      "category": "product",
+      "zh": {
+        "title": "弦养",
+        "subtitle": "跟练八段锦，听见动作反馈",
+        "role": "产品发起人 · 产品设计与前端 UI",
+        "event": "西客松 · XIHACK 2026",
+        "intro": "练八段锦时，低头看屏幕很容易打断动作。我提出让琴声提示动作是否到位，让人专心跟练。",
+        "sections": [
+          {
+            "heading": "让反馈跟上动作",
+            "body": "我把实时骨架、弦位高亮和声音反馈放进八式跟练界面。练习者可以跳过当前一式，也可以切换到手动跟练。"
+          },
+          {
+            "heading": "用真机数据校准",
+            "body": "我们用 MediaPipe 在浏览器本地识别 33 个身体关键点，用 6,039 帧真机数据校准动作判定，交付可在手机上体验的网页演示。"
+          }
+        ],
+        "linkText": "在 GitHub 查看"
+      },
+      "en": {
+        "title": "Xianyang",
+        "subtitle": "Audio cues for Baduanjin practice",
+        "role": "Project initiator · Product & UI design",
+        "event": "XIHACK 2026",
+        "intro": "Looking down at a screen can interrupt a Baduanjin movement. I proposed an audible cue to signal when a pose is in place.",
+        "sections": [
+          {
+            "heading": "Feedback in motion",
+            "body": "I paired a live skeleton with visual and audible cues for all eight movements. People can skip a pose or switch to manual practice."
+          },
+          {
+            "heading": "Testing on real devices",
+            "body": "We used MediaPipe to track 33 landmarks locally in the browser. We calibrated the mobile web demo with 6,039 frames captured on real devices."
+          }
+        ],
+        "linkText": "View on GitHub"
+      },
+      "link": "https://github.com/0207-hcy/xianyang-s4",
+      "images": [
+        "work/xianyang.jpg"
+      ],
+      "files": [],
+      "links": []
+    },
+    {
+      "id": "linkmind",
+      "category": "product",
+      "zh": {
+        "title": "知心 LinkMind",
+        "subtitle": "记住细节，想起下一次问候",
+        "role": "产品发起人 · 产品设计与前端 UI",
+        "event": "TRAE.ai 全国大学生创造力大赛",
+        "intro": "送礼前，朋友提过的偏好可能藏在很久以前的一张截图里。我设计了知心，把散落在文字、聊天记录和图片里的人物线索整理到一起。",
+        "sections": [
+          {
+            "heading": "一条记忆能用在哪里",
+            "body": "我让关系问答、关怀、送礼和商务跟进等六类场景共用一套记忆。遇到重名或互相矛盾的记录，用户可以查看来源，再确认该保留哪一条。"
+          },
+          {
+            "heading": "三个人，48 小时",
+            "body": "我主持六轮需求评审，记录 39 项决策，确定 12 项优先功能与 13 项验收标准，最终交付包含 10 张页面示意的 16 页产品需求文档。"
+          }
+        ],
+        "linkText": ""
+      },
+      "en": {
+        "title": "LinkMind",
+        "subtitle": "Remember details and follow up",
+        "role": "Project initiator · Product & UI design",
+        "event": "TRAE.ai Student Creativity Competition",
+        "intro": "A friend’s gift preferences might be buried in an old screenshot. I designed LinkMind to bring together details from notes, chats and images.",
+        "sections": [
+          {
+            "heading": "One memory, six uses",
+            "body": "I designed six uses for a shared memory, including gift ideas and business follow-ups. People can review sources to resolve conflicting details or distinguish namesakes."
+          },
+          {
+            "heading": "Three people, 48 hours",
+            "body": "I led six reviews and documented 39 decisions. We agreed on 12 essential features and 13 acceptance criteria. My 16-page requirements document included 10 screen designs."
+          }
+        ],
+        "linkText": ""
+      },
+      "link": "",
+      "images": [],
+      "files": [],
+      "links": []
+    },
+    {
+      "id": "chinamate",
+      "category": "product",
+      "zh": {
+        "title": "华伴 ChinaMate",
+        "subtitle": "把来华准备排成三十天计划",
+        "role": "产品发起人 · 产品设计与前端 UI",
+        "event": "知乎黑客松",
+        "intro": "收到录取通知后，先办签证，还是先订住宿？我为来华国际学生设计了一份能随个人进度调整的行前计划。",
+        "sections": [
+          {
+            "heading": "哪些事可以先做",
+            "body": "我把录取、签证、住宿和交通拆成 11 个任务模板，列出每项的前置条件和完成标准。某一步延期，后面的任务就按依赖关系重新排序。"
+          },
+          {
+            "heading": "给规则和 AI 分工",
+            "body": "规则决定任务是否适用、先做哪项，AI 负责解释和翻译材料。我设计了七个英文移动端页面，为界面、业务规则和 AI 输出分别制定验收方案。"
+          }
+        ],
+        "linkText": ""
+      },
+      "en": {
+        "title": "ChinaMate",
+        "subtitle": "A 30-day plan for studying in China",
+        "role": "Project initiator · Product & UI design",
+        "event": "Zhihu Hackathon",
+        "intro": "After receiving an offer, should you apply for a visa or book accommodation first? I designed a preparation plan that adapts to each international student’s progress.",
+        "sections": [
+          {
+            "heading": "What comes first?",
+            "body": "I mapped admissions, visas, housing and travel to 11 task templates. Each has prerequisites and a clear finish line, so the plan can reorder tasks after a delay."
+          },
+          {
+            "heading": "Where AI helps",
+            "body": "Rules decide which tasks apply and in what order. AI explains and translates documents. I designed seven mobile screens in English and specified checks for the interface, rules and AI responses."
+          }
+        ],
+        "linkText": ""
+      },
+      "link": "",
+      "images": [],
+      "files": [],
+      "links": []
+    },
+    {
+      "id": "language",
+      "category": "product",
+      "zh": {
+        "title": "AI 语言学习工作台",
+        "subtitle": "从听写到复述的英法语练习",
+        "role": "独立设计与开发",
+        "event": "个人自学项目",
+        "intro": "自学英语和法语时，我常常用同一段材料练好几天。我给自己做了一个工作台，记录上次练到哪一步。",
+        "sections": [
+          {
+            "heading": "一段材料，反复练习",
+            "body": "我先用纸笔听写，再对照逐字稿理解句子，最后跟读、背诵和复述。六个阶段可以自由切换，每次录音都能回听。"
+          },
+          {
+            "heading": "留出写字的时间",
+            "body": "我把难词听写设成每词读两遍，默认停八秒，间隔可调。工作台接入 DeepSeek、讯飞语音识别和 Supabase，记录每篇材料和每个阶段的练习时长。"
+          }
+        ],
+        "linkText": "打开工作台"
+      },
+      "en": {
+        "title": "Language Desk",
+        "subtitle": "English and French listening practice",
+        "role": "Solo designer & developer",
+        "event": "Personal project",
+        "intro": "When learning English and French, I often spend several days on one clip. I built a workspace to pick up where I left off.",
+        "sections": [
+          {
+            "heading": "Working through a clip",
+            "body": "I write down what I hear, check the transcript, then shadow, memorize and retell the passage. I can switch between six stages and play back my recordings."
+          },
+          {
+            "heading": "Time to write",
+            "body": "For tricky words, I added two readings and an adjustable eight-second pause. The workspace uses DeepSeek, iFLYTEK speech recognition and Supabase, with practice time tracked by passage and stage."
+          }
+        ],
+        "linkText": "Open workspace"
+      },
+      "link": "https://first-thing-english-lyy.veronica985.chatgpt.site/",
+      "images": [
+        "work/language.jpg"
+      ],
+      "files": [],
+      "links": []
+    },
+    {
+      "id": "film",
+      "category": "media",
+      "zh": {
+        "title": "乡村儿童创意短片",
+        "subtitle": "和两名小学生一起拍短片",
+        "role": "创作指导 · 分镜与剪辑",
+        "event": "华硕 e 创 · 乡村支教",
+        "intro": "三天时间，我和两名乡村小学生一起，把他们的创意做成了一部 90 秒的 AI 短片。",
+        "sections": [
+          {
+            "heading": "把故事拆成镜头",
+            "body": "我带着孩子们梳理故事、设定角色，再把情节画成分镜。每个镜头里要出现谁、在哪里、做什么，都在生成画面之前一起想清楚。"
+          },
+          {
+            "heading": "让同一个角色走过不同场景",
+            "body": "我用 NeoWow 生成图像和视频，反复调整提示词，让人物在不同场景里保持一致，再剪辑成片。作品获得最佳 AIGC 视频奖。"
+          }
+        ],
+        "linkText": "查看项目报道"
+      },
+      "en": {
+        "title": "A Story in 90 Seconds",
+        "subtitle": "A short film with two young storytellers",
+        "role": "Creative mentor · Storyboards & editing",
+        "event": "ASUS · Rural education program",
+        "intro": "Two primary school students and I spent three days turning their ideas into a 90-second AI-assisted film.",
+        "sections": [
+          {
+            "heading": "From story to shots",
+            "body": "I helped the children develop the characters and storyboard the plot. We decided who appeared in each shot, where they were and what they did before generating the images."
+          },
+          {
+            "heading": "Keeping characters consistent",
+            "body": "I refined prompts in NeoWow to keep the characters recognizable across scenes, then edited the footage. Our film won the Best AIGC Video award."
+          }
+        ],
+        "linkText": "Read about the project"
+      },
+      "link": "https://mp.weixin.qq.com/s/bRgsj4zroES6JUtBzfOhWA",
+      "images": [
+        "work/aigc.jpg"
+      ],
+      "files": [],
+      "links": []
+    },
+    {
+      "id": "community",
+      "category": "lab",
+      "zh": {
+        "title": "社群活动站",
+        "subtitle": "从名片互投到实时揭榜",
+        "role": "独立设计与开发",
+        "event": "网易小蜜蜂社群",
+        "intro": "五十多位创作者刚进同一个群，怎样让大家认识彼此？我做了一面名片墙，把第一次自我介绍变成了一场投票。",
+        "sections": [
+          {
+            "heading": "从认识人到看见作品",
+            "body": "名片墙收录了 55 位创作者的自画像。我又加了一面作品打卡墙，成员可以发布作品、互相点赞，参加每周评选。"
+          },
+          {
+            "heading": "让结果同步更新",
+            "body": "我用 Supabase 同步投票和实时榜单。组长在管理台设置截止时间，到点自动揭榜。活动约有 50 人参与，产生 50 多次投票互动。"
+          }
+        ],
+        "linkText": "在 GitHub 查看"
+      },
+      "en": {
+        "title": "Community Hub",
+        "subtitle": "Introductions, voting and live rankings",
+        "role": "Solo designer & developer",
+        "event": "NetEase community project",
+        "intro": "How do you introduce more than fifty creators to each other? I built a profile wall and turned introductions into a community vote.",
+        "sections": [
+          {
+            "heading": "From profiles to projects",
+            "body": "The wall featured 55 self-portraits. I added a second wall for members to share work, give likes and take part in a weekly showcase."
+          },
+          {
+            "heading": "Live results",
+            "body": "I used Supabase to keep votes and rankings in sync. Organizers could schedule the results reveal. Around 50 people participated and cast over 50 votes."
+          }
+        ],
+        "linkText": "View on GitHub"
+      },
+      "link": "https://github.com/0207-hcy/community-activity-site",
+      "images": [
+        "work/vote.png"
+      ],
+      "files": [],
+      "links": []
+    },
+    {
+      "id": "hermes",
+      "category": "lab",
+      "zh": {
+        "title": "Hermes 个人助手",
+        "subtitle": "把智能助手接入日常工作",
+        "role": "部署与应用探索",
+        "event": "北辰青年 · AI 项目实习",
+        "intro": "在北辰青年实习期间，我部署了 Hermes，尝试把 AI 助手用在自己的日常工作里。",
+        "sections": [
+          {
+            "heading": "从哪里开始用",
+            "body": "当时我在搭建个人网站，也要整理团队的演示和项目成果。这些日常工作给了我观察智能助手使用场景的切入点。"
+          },
+          {
+            "heading": "我关心的问题",
+            "body": "哪些步骤可以交给助手，哪些内容仍然需要我亲自判断？这是我在个人工作流里试用 Hermes 时关注的问题。"
+          }
+        ],
+        "linkText": ""
+      },
+      "en": {
+        "title": "Hermes",
+        "subtitle": "Exploring a personal AI assistant",
+        "role": "Deployment & testing",
+        "event": "Beichen Youth · AI internship",
+        "intro": "During my internship at Beichen Youth, I deployed Hermes to explore how a personal AI assistant could fit into my work.",
+        "sections": [
+          {
+            "heading": "Where to start",
+            "body": "I was building my website and organizing team demos and project materials. Those tasks gave me a starting point for thinking about where an assistant could help."
+          },
+          {
+            "heading": "A question to explore",
+            "body": "Which steps can I delegate, and where do I need to make the call myself? That question guided my experiments with Hermes."
+          }
+        ],
+        "linkText": ""
+      },
+      "link": "",
+      "images": [],
+      "files": [],
+      "links": []
+    },
+    {
+      "id": "detective",
+      "category": "product",
+      "zh": {
+        "title": "侦探社",
+        "subtitle": "查证快讯，带着出处写稿",
+        "role": "产品策划 · 前端与评测",
+        "event": "WaytoAGI 1024 · 西安赛区",
+        "intro": "收到一张快讯截图，哪些说法值得引用？我为 AI 内容创作者设计了一个从查证到写稿的工具。",
+        "sections": [
+          {
+            "heading": "一句一句找证据",
+            "body": "我把文本和截图拆成可查证的说法，优先寻找官方发布，再和独立来源交叉核对。证据不足时，调查报告会保留疑问。"
+          },
+          {
+            "heading": "允许暂时没有答案",
+            "body": "我组织了 25 条有标准答案的样本测试。系统正确判断 20 条，另有 5 条没有下结论。我们还录制了三次实时查询，展示从检索到生成带引用稿件的过程。"
+          }
+        ],
+        "linkText": "在小红书查看"
+      },
+      "en": {
+        "title": "The Detective Agency",
+        "subtitle": "Check claims and write with sources",
+        "role": "Product planning · Front end & evaluation",
+        "event": "WaytoAGI 1024 · Xi’an",
+        "intro": "Which claims in a news screenshot can a writer cite? I designed a tool to help creators check AI news before drafting a story.",
+        "sections": [
+          {
+            "heading": "Checking each claim",
+            "body": "I designed a process that breaks text and screenshots into individual claims, checks official sources and cross-references independent reports. Inconclusive findings stay open."
+          },
+          {
+            "heading": "Leaving a question open",
+            "body": "I organized a test with 25 known answers. The tool returned 20 correct judgments and left five unresolved. We recorded three live searches showing how sources informed the draft."
+          }
+        ],
+        "linkText": "View on Xiaohongshu"
+      },
+      "link": "https://xhslink.cn/o/6fah9kUUkv8",
+      "images": [],
+      "files": [],
+      "links": []
+    },
+    {
+      "id": "shiji",
+      "category": "product",
+      "zh": {
+        "title": "拾迹",
+        "subtitle": "循着旧照片寻找来历",
+        "role": "产品策划 · 前端与服务设计",
+        "event": "WaytoAGI 1024 · OPC 赛道",
+        "intro": "一张旧照片、一件旧物，甚至一句模糊的描述，都可能是调查的起点。我设计了拾迹，让人能沿着证据一步步追溯来历。",
+        "sections": [
+          {
+            "heading": "把出处放回场景里",
+            "body": "我把图像识别和多轮检索串起来，合并来自同一发布方的结果。在三维历史场景里，用户可以点开核验卡，对照不同来源和有分歧的说法。"
+          },
+          {
+            "heading": "还缺哪条线索",
+            "body": "线索不足时，我设计了补拍细节、补充年代或地点的提示。我用三次真实查询和一次证据不足的示范检验流程，并完成正阳门东车站的样例报告。"
+          }
+        ],
+        "linkText": "在小红书查看"
+      },
+      "en": {
+        "title": "Shiji",
+        "subtitle": "Tracing the stories behind old photographs",
+        "role": "Product planning · Front end & service design",
+        "event": "WaytoAGI 1024 · OPC track",
+        "intro": "An old photograph, an object or a few words can start an investigation. I designed Shiji so people can follow the evidence behind a possible origin.",
+        "sections": [
+          {
+            "heading": "Evidence in context",
+            "body": "I paired image recognition with several rounds of research and grouped results by publisher. Inside a 3D scene, people can open cards to compare sources and conflicting accounts."
+          },
+          {
+            "heading": "The missing clue",
+            "body": "When evidence runs short, the interface asks for a detail shot, date or location. I tested three real searches and one inconclusive case, then prepared a sample report on Zhengyangmen East Station."
+          }
+        ],
+        "linkText": "View on Xiaohongshu"
+      },
+      "link": "https://xhslink.cn/o/AqV849zhG91",
+      "images": [],
+      "files": [],
+      "links": []
+    },
+    {
+      "id": "photo",
+      "category": "media",
+      "zh": {
+        "title": "镜头里的现场",
+        "subtitle": "活动、人像与风景摄影",
+        "role": "摄影",
+        "event": "摄影作品选",
+        "intro": "拍活动时，我会先找一张能交代全场的画面，再把镜头转向观众。台下举起的手、专注的眼神，也在讲当天的故事。",
+        "sections": [
+          {
+            "heading": "在现场跟着人走",
+            "body": "第 20 届亚布力企业家论坛期间，我连续三天跟拍嘉宾的参会行程。做这类拍摄，需要先读懂议程，在嘉宾抵达前确定机位，跟上临时变化。"
+          },
+          {
+            "heading": "人像与风景",
+            "body": "从舞台走到户外，节奏慢了下来。这组照片里，我把人放在树荫、窗边和草地上，也单独留下了建筑、林荫道和水面。"
+          }
+        ],
+        "linkText": ""
+      },
+      "en": {
+        "title": "Through my lens",
+        "subtitle": "Events, portraits and landscapes",
+        "role": "Photographer",
+        "event": "Photography",
+        "intro": "I start with a wide shot, then turn towards the audience. A raised hand or a look of concentration tells another part of the story.",
+        "sections": [
+          {
+            "heading": "Following people",
+            "body": "At the 20th Yabuli forum, I documented guests over three days. I worked from the schedule, checked positions early and adjusted as the itinerary changed."
+          },
+          {
+            "heading": "Portraits and places",
+            "body": "Outside the venue, the pace slows down. The portraits use window light, grass and foliage. The landscapes follow architecture, trees and water."
+          }
+        ],
+        "linkText": ""
+      },
+      "link": "",
+      "images": [
+        "media/event-1.jpg",
+        "media/event-2.jpg",
+        "media/event-3.jpg",
+        "media/event-4.jpg",
+        "media/event-5.jpg",
+        "media/event-6.jpg",
+        "media/portrait-1.jpg",
+        "media/portrait-2.jpg",
+        "media/portrait-3.jpg",
+        "media/landscape-1.jpg",
+        "media/landscape-2.jpg",
+        "media/landscape-3.jpg"
+      ],
+      "files": [],
+      "links": []
+    },
+    {
+      "id": "video",
+      "category": "media",
+      "zh": {
+        "title": "从采访到银幕",
+        "subtitle": "新闻采编、直播与电影展快剪",
+        "role": "采访 / 拍摄 / 剪辑 / 主持",
+        "event": "陇县融媒体中心 · 源点西部电影展",
+        "intro": "做实习记者时，我独立完成了 20 多条视频的拍摄和后期。到了电影展，我一边记录镜头里的主创和观众，一边拿起话筒主持路演。",
+        "sections": [
+          {
+            "heading": "一条新闻怎样交到观众手上",
+            "body": "我参与专题采编、人物访谈和时政新闻拍摄，也做直播前的流程梳理、多机位协调和稿件校对。画面里的信息和文稿里的事实，要在播出前一一对得上。"
+          },
+          {
+            "heading": "从幕后走到台前",
+            "body": "第五届源点西部电影展期间，我参与开幕式直播，完成 5 条宣传短片及花絮剪辑，协调高校、影院和主创团队，独立主持了 3 场路演。"
+          }
+        ],
+        "linkText": ""
+      },
+      "en": {
+        "title": "From field to screen",
+        "subtitle": "News, live events and film",
+        "role": "Reporting / Camera / Editing / Hosting",
+        "event": "Longxian Media Center · Origin Western Film Festival",
+        "intro": "I shot and edited over twenty videos as a reporting intern. At the film festival, I moved between documenting audiences and hosting conversations with filmmakers.",
+        "sections": [
+          {
+            "heading": "Getting a story on air",
+            "body": "I worked on interviews, features and local news. For live coverage I helped plan the running order, coordinate cameras and check the script against the footage."
+          },
+          {
+            "heading": "Behind the camera and on stage",
+            "body": "I worked on the opening livestream, edited five promotional and behind-the-scenes cuts, coordinated campuses and cinemas, and hosted three screenings with Q&As."
+          }
+        ],
+        "linkText": ""
+      },
+      "link": "",
+      "images": [
+        "work/film.png",
+        "work/news.jpg",
+        "work/interview.png",
+        "work/aerial.png"
+      ],
+      "files": [],
+      "links": [
+        {
+          "zh": "影展快剪",
+          "en": "Film festival cut",
+          "url": "https://weixin.qq.com/sph/Az8c5elT0u"
+        },
+        {
+          "zh": "航拍作品",
+          "en": "Aerial film",
+          "url": "https://pan.baidu.com/s/1vjfAAv0EIGOyIUvg9m-VxQ?pwd=i896"
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "category": "media",
+      "zh": {
+        "title": "信息的版面",
+        "subtitle": "公益长图、海报与图文排版",
+        "role": "平面设计 / 图文编辑",
+        "event": "华商网 · 校园传播",
+        "intro": "读者滑过一张长图时，哪一句话能让人停下来？在校园主题的宣传图和公众号推文里，我尝试用标题、插图和留白安排阅读顺序。",
+        "sections": [
+          {
+            "heading": "从一张海报到一篇推文",
+            "body": "我用 AI 工具和 Canva 参与制作华商网公益宣传长图。换到公众号里，还得考虑段落的长度、配图的位置，以及读者在手机上一次能看到多少内容。"
+          }
+        ],
+        "linkText": "查看华商网报道"
+      },
+      "en": {
+        "title": "Designing for clarity",
+        "subtitle": "Posters and editorial design",
+        "role": "Graphic design / Editorial",
+        "event": "HSW · Campus media",
+        "intro": "What makes someone stop scrolling? I use headlines, illustrations and space to sequence a poster or a long-form post.",
+        "sections": [
+          {
+            "heading": "From poster to article",
+            "body": "I used AI tools and Canva for a public information campaign with HSW. For WeChat articles, I also planned paragraph length, illustration placement and the rhythm of a phone screen."
+          }
+        ],
+        "linkText": "View coverage"
+      },
+      "link": "https://zhengqi.hsw.cn/system/2026/0709/1802885.shtml",
+      "images": [
+        "work/design.png",
+        "media/sheet-14.jpg",
+        "media/sheet-15.jpg"
+      ],
+      "files": [],
+      "links": [
+        {
+          "zh": "图文排版",
+          "en": "WeChat article",
+          "url": "https://mp.weixin.qq.com/s/bA5eQVGm1GIBh3e6K_iCqA"
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "category": "media",
+      "zh": {
+        "title": "写给不同的读者",
+        "subtitle": "从社交平台文案到活动策划",
+        "role": "文案 / 策划",
+        "event": "公众号 · 小红书 · 抖音",
+        "intro": "在社交平台写第一句话，在活动方案里列执行步骤，在微电影脚本里安排镜头。这几种写作，都要先想清楚谁会读，读完要做什么。",
+        "sections": [
+          {
+            "heading": "写给手机屏幕",
+            "body": "小红书与抖音文案累计阅读 12 万次以上，公众号文案累计阅读 2 万次以上。短内容要尽快交代读者关心的问题，长文要把信息按顺序铺开。"
+          },
+          {
+            "heading": "写给执行者",
+            "body": "在活动方案和微电影脚本里，我把主题拆成场景、流程和分工。这也是我后来写产品需求文档时，梳理用户动作与页面反馈的起点。"
+          }
+        ],
+        "linkText": ""
+      },
+      "en": {
+        "title": "Writing for different audiences",
+        "subtitle": "Copywriting, scripts and planning",
+        "role": "Writer / Planner",
+        "event": "WeChat · RedNote · Douyin",
+        "intro": "An opening line, an event plan and a film script ask different things of their readers. I start by asking who is reading and what they need next.",
+        "sections": [
+          {
+            "heading": "Writing for mobile",
+            "body": "My copy reached 120,000+ reads across RedNote and Douyin, and 20,000+ on WeChat. A short post starts with a question. A long article needs a sequence."
+          },
+          {
+            "heading": "Writing for the team",
+            "body": "For event plans and short film scripts, I break down scenes, sequences and roles. That practice now informs how I document user actions and interface feedback."
+          }
+        ],
+        "linkText": ""
+      },
+      "link": "",
+      "images": [
+        "media/sheet-18.jpg",
+        "media/sheet-19.jpg"
+      ],
+      "files": [],
+      "links": [
+        {
+          "zh": "公众号作品 01",
+          "en": "WeChat 01",
+          "url": "https://mp.weixin.qq.com/s/uGN8Sz7jz9hcAHWjOzPW4A"
+        },
+        {
+          "zh": "公众号作品 02",
+          "en": "WeChat 02",
+          "url": "https://mp.weixin.qq.com/s/KwZNgNARTq-kgIF7KsWeBA"
+        }
+      ]
+    },
+    {
+      "id": "social",
+      "category": "media",
+      "zh": {
+        "title": "账号背后的选择",
+        "subtitle": "个人图文与知识类账号运营",
+        "role": "选题 / 拍剪 / 运营",
+        "event": "石头如是说 · @LIU 六拾一",
+        "intro": "一个账号讲考公考研，一个账号记自己的成长。我在两种语气之间切换，也从播放和完播数据里看选题和剪辑还能怎么改。",
+        "sections": [
+          {
+            "heading": "石头如是说",
+            "body": "在抖音、小红书和视频号累计发布 200 多条内容，单条播放超过 2 万。调整选题和剪辑后，垂类内容播放占比提升 40%，平均完播率提升 32%。"
+          },
+          {
+            "heading": "@LIU 六拾一",
+            "body": "我独立运营个人图文账号，记录学习和生活，累计获得全平台 10 万多次浏览。"
+          }
+        ],
+        "linkText": "打开视频号"
+      },
+      "en": {
+        "title": "Behind the feed",
+        "subtitle": "Personal and educational channels",
+        "role": "Editorial / Video / Operations",
+        "event": "Shitou · @LIU",
+        "intro": "One channel covers exam preparation. The other is a personal journal. I adjust the voice for each and use viewing data to improve the next edit.",
+        "sections": [
+          {
+            "heading": "Shitou",
+            "body": "I published 200+ posts across three platforms. One video passed 20,000 views. After changes to topics and editing, the share of niche views rose 40% and average completion rose 32%."
+          },
+          {
+            "heading": "@LIU",
+            "body": "My independently run photo journal about learning and daily life reached over 100,000 views across platforms."
+          }
+        ],
+        "linkText": "WeChat Channels"
+      },
+      "link": "https://weixin.qq.com/sph/A2O2m7IeqX",
+      "images": [
+        "work/stone.jpg",
+        "work/liu.jpg",
+        "media/sheet-21.jpg",
+        "media/sheet-22.jpg"
+      ],
+      "files": [],
+      "links": []
+    }
+  ],
+  "zh": {
+    "headline": "嗨，我是李思雨。\n让好奇发生。",
+    "roles": "AI 产品 / 新媒体 / 影像",
+    "description": "在西安读网络与新媒体。我用镜头和文字记录现场，也把采访和生活里遇到的问题，做成可以上手的 AI 产品。",
+    "letters": "把今天冒出来的一个小念头，做成明天能上手试的原型。\n带上相机去现场，多听一个人的故事。\n明天再找一个人，看看他会怎样用我做的东西。",
+    "workTitle": "精选作品",
+    "mediaTitle": "传媒作品",
+    "notesTitle": "项目手记",
+    "ideasTitle": "灵感实验室",
+    "aboutTitle": "关于我",
+    "greeting": "你好，我是李思雨。",
+    "about": "我在西安欧亚学院读网络与新媒体。采访时，我习惯多问一句。剪片时，我会想观众先看到什么。做产品时，这些问题变成了「用户现在卡在哪里，下一步怎么走？」",
+    "education": "网络与新媒体本科 · 2025 – 2029 · GPA 3.6",
+    "skills": "产品策划 / AI 原型 / 影像采编 / 内容运营",
+    "methodTitle": "从现场到原型",
+    "method": "拍片前，我先听人把故事讲完。和两个孩子一起做短片时，我们先想清楚每个镜头要讲什么，再用 AI 把画面做出来。\n\n做社群时，大家的自我介绍很快就被群消息淹没了。我给每个人做了一张名片，再把作品打卡和投票放到同一个小站里。",
+    "memo": "先听一个故事，画一张分镜，再做一个能上手试的原型。",
+    "contactTitle": "一起做点有趣的事。",
+    "contact": "想聊产品、拍摄，或一起策划一场活动，欢迎写信给我。",
+    "thanks": "谢谢你看到这里",
+    "message": "翻相册时，我最喜欢的常常是那些平凡的日子。也给今天的你，留一张照片吧。",
+    "notes": {
+      "film": {
+        "title": "三天时间，和两个孩子一起完成一部短片",
+        "body": "一分半钟的片长，三天时间，两位小学生。接到乡村支教的创作任务时，我最想保住的，是孩子们讲故事时自己的想法。\n\n我们从故事和分镜开始。画面一张张生成，同一个角色到了下个镜头，长相就可能变了。我反复调整提示词，把需要延续的特征写清楚。最后再用剪辑把这些镜头连起来，让孩子们的故事从头讲到尾。"
+      },
+      "community": {
+        "title": "五十人的社群，第一句话怎么说？",
+        "body": "在群里发一段自我介绍，很容易被后面的消息盖住。做网易小蜜蜂社群组长时，我给每位创作者留了一张名片，让大家先逛逛彼此的自画像，也可以投出一票。\n\n认识之后，作品也需要得到回应。于是我把作品打卡单独放在一面墙上，让成员可以点赞，到截止时间再揭晓榜单。这次活动有约 50 人参与，产生了 50 多次投票互动。"
+      },
+      "social": {
+        "title": "从完播率回看一次剪辑",
+        "body": "做「石头如是说」这个账号，我关心两个不同的问题。考公考研的选题有没有被目标读者看到？点进来的人，又有没有把视频看完？\n\n我把垂类内容的播放占比和平均完播率放在一起看，前者提醒我检查选题，后者让我回去重新看剪辑。累计发出 200 多条内容后，垂类播放占比提升了 40%，平均完播率提升了 32%。"
+      }
+    }
+  },
+  "en": {
+    "headline": "Stay curious.\nMake it real.",
+    "roles": "AI Products / Media / Film",
+    "description": "I’m Siyu Li, a new media student in Xi’an. I design AI products, shoot films and write about the people I meet.",
+    "letters": "Try turning one small question into a working prototype.\nPick up the camera. Listen to one more story.\nTake a first draft outside and see who uses it.",
+    "workTitle": "Selected work",
+    "mediaTitle": "Media & storytelling",
+    "notesTitle": "Field notes",
+    "ideasTitle": "Little experiments",
+    "aboutTitle": "About me",
+    "greeting": "Hi, I’m Siyu Li.",
+    "about": "I study Internet and New Media at Xi’an Eurasia University. In interviews I listen for details, in an edit I choose what comes first, and in product design I decide what someone needs to do next.",
+    "education": "Internet and New Media · 2025 – 2029 · GPA 3.6",
+    "skills": "Product design / Prototyping / Film / Editorial",
+    "methodTitle": "From fieldwork to a prototype",
+    "method": "Before I film, I listen. When I made a short with two children, we started with their story and drew the scenes before generating any images.\n\nFor the creator group I led, introductions kept getting buried in the chat. I built a wall of profile cards, then a place for the group to post work and vote.",
+    "memo": "Listen first. Sketch a scene. Make something someone can try.",
+    "contactTitle": "Let’s make something.",
+    "contact": "For a product idea, a shoot or a conversation, write to me.",
+    "thanks": "Thanks for stopping by!",
+    "message": "My favorite photos are often of ordinary days. Take one to remember today.",
+    "notes": {
+      "film": {
+        "title": "A film in three days, with two young directors",
+        "body": "We had three days and ninety seconds of screen time. My two collaborators were primary school pupils. I wanted their ideas to survive every step from a conversation to the final cut.\n\nWe started with the story and storyboard. The same character could look different from one shot to the next, so I revised prompts around the features that needed to stay consistent. Editing brought the images back to the children’s story."
+      },
+      "community": {
+        "title": "How do you break the ice for fifty people?",
+        "body": "A first introduction in a group chat is quickly buried. For the NetEase creator group, I made a wall of profile cards so that people could meet by looking around and voting.\n\nA second wall gave their work a place of its own. Likes arrived throughout the activity, and rankings were revealed at the deadline. About fifty members took part in more than fifty votes."
+      },
+      "social": {
+        "title": "What completion rates taught me about editing",
+        "body": "The topic gets a viewer to stop. The edit gives them a reason to stay. For Shitou, I looked at how much of our traffic went to study-related posts and how many people watched through the end.\n\nThose numbers led me back to topic choice and editing. Across more than two hundred posts, the share of niche views rose 40% and average completion rose 32%."
+      }
+    }
+  }
+}
