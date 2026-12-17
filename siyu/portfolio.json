@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "updated": 0,
+  "version": 2,
+  "updated": 1797499382890,
   "email": "2660906814@qq.com",
   "github": "https://github.com/0207-hcy",
   "resume": "./resume.pdf",
@@ -245,9 +245,9 @@
       "zh": {
         "title": "乡村儿童创意短片",
         "subtitle": "和两名小学生一起拍短片",
-        "role": "创作指导 · 分镜与剪辑",
+        "role": "志愿者联合导演 · 分镜与剪辑",
         "event": "华硕 e 创 · 乡村支教",
-        "intro": "三天时间，我和两名乡村小学生一起，把他们的创意做成了一部 90 秒的 AI 短片。",
+        "intro": "三天时间，我和两名乡村小学生一起，把他们的童诗做成了 90 秒的 AI 短片《心上的诗，脚下的国》。短片收录在华硕 e 创公益的特别展映中。",
         "sections": [
           {
             "heading": "把故事拆成镜头",
@@ -255,17 +255,17 @@
           },
           {
             "heading": "让同一个角色走过不同场景",
-            "body": "我用 NeoWow 生成图像和视频，反复调整提示词，让人物在不同场景里保持一致，再剪辑成片。作品获得最佳 AIGC 视频奖。"
+            "body": "我用 NeoWow 生成图像和视频，反复调整提示词，让人物在不同场景里保持一致，再剪辑成片。华硕 e 创公益在特别展映中授予这部短片「最佳赤笔丹青」荣誉。"
           }
         ],
-        "linkText": "查看项目报道"
+        "linkText": "华硕 e 创公益 · 这次校园放映会，有点不一样"
       },
       "en": {
         "title": "A Story in 90 Seconds",
         "subtitle": "A short film with two young storytellers",
-        "role": "Creative mentor · Storyboards & editing",
+        "role": "Volunteer co-director · Storyboards and editing",
         "event": "ASUS · Rural education program",
-        "intro": "Two primary school students and I spent three days turning their ideas into a 90-second AI-assisted film.",
+        "intro": "Two primary school pupils and I turned their poem into a 90-second AI short in three days. ASUS featured our film in its special screening.",
         "sections": [
           {
             "heading": "From story to shots",
@@ -273,10 +273,10 @@
           },
           {
             "heading": "Keeping characters consistent",
-            "body": "I refined prompts in NeoWow to keep the characters recognizable across scenes, then edited the footage. Our film won the Best AIGC Video award."
+            "body": "I refined prompts in NeoWow to keep the characters recognizable across scenes, then edited the footage. The film received a visual storytelling honor in the ASUS showcase."
           }
         ],
-        "linkText": "Read about the project"
+        "linkText": "ASUS · A different kind of school screening"
       },
       "link": "https://mp.weixin.qq.com/s/bRgsj4zroES6JUtBzfOhWA",
       "images": [
@@ -518,14 +518,20 @@
         "media/landscape-3.jpg"
       ],
       "files": [],
-      "links": []
+      "links": [
+        {
+          "zh": "摄影 · 《喀斯特迷雾》映后见面会",
+          "en": "Photographer · Lost in Karst post-screening Q&A",
+          "url": "https://mp.weixin.qq.com/s/avRMzF7Hh7au1Jp7v_uItg"
+        }
+      ]
     },
     {
       "id": "video",
       "category": "media",
       "zh": {
         "title": "从采访到银幕",
-        "subtitle": "新闻采编、直播与电影展快剪",
+        "subtitle": "新闻采编、影展快剪与映后主持",
         "role": "采访 / 拍摄 / 剪辑 / 主持",
         "event": "陇县融媒体中心 · 源点西部电影展",
         "intro": "做实习记者时，我独立完成了 20 多条视频的拍摄和后期。到了电影展，我一边记录镜头里的主创和观众，一边拿起话筒主持路演。",
@@ -543,7 +549,7 @@
       },
       "en": {
         "title": "From field to screen",
-        "subtitle": "News, live events and film",
+        "subtitle": "Reporting, editing and hosting Q&As",
         "role": "Reporting / Camera / Editing / Hosting",
         "event": "Longxian Media Center · Origin Western Film Festival",
         "intro": "I shot and edited over twenty videos as a reporting intern. At the film festival, I moved between documenting audiences and hosting conversations with filmmakers.",
@@ -577,6 +583,41 @@
           "zh": "航拍作品",
           "en": "Aerial film",
           "url": "https://pan.baidu.com/s/1vjfAAv0EIGOyIUvg9m-VxQ?pwd=i896"
+        },
+        {
+          "zh": "主持 · 《山野》映后见面会",
+          "en": "Host · Shan Ye post-screening Q&A",
+          "url": "https://mp.weixin.qq.com/s/KwZNgNARTq-kgIF7KsWeBA"
+        },
+        {
+          "zh": "主持 · 《一百五十秒》映后见面会",
+          "en": "Host · 150 Seconds post-screening Q&A",
+          "url": "https://mp.weixin.qq.com/s/bkiEabSHzcYNNW8vB4F3dQ"
+        },
+        {
+          "zh": "主持 · 高校种子放映回顾｜西安欧亚学院",
+          "en": "Host · Campus screening at Xi’an Eurasia University",
+          "url": "https://mp.weixin.qq.com/s/5mkzpfw1ySCl8ahvOgzRLQ"
+        },
+        {
+          "zh": "见习记者 · 陇县市场监管局开展节前食品安全专项检查",
+          "en": "Trainee reporter · Holiday food inspections in Longxian",
+          "url": "https://mp.weixin.qq.com/s/hOJfyQahd2JmZ2nWAPdjmg"
+        },
+        {
+          "zh": "见习记者 · 专题访谈：陇县曹家湾镇党委书记张小勇",
+          "en": "Trainee reporter · Interview with Zhang Xiaoyong of Caojiawan",
+          "url": "https://mp.weixin.qq.com/s/Q9To0_0tOfNe7RT9aekZew"
+        },
+        {
+          "zh": "见习记者 · 陇县家电厨卫以旧换新进社区、进楼盘",
+          "en": "Trainee reporter · Longxian’s appliance trade-in program",
+          "url": "https://mp.weixin.qq.com/s/3N_0xUv_D7rI7TeHp64HNg"
+        },
+        {
+          "zh": "实习记者 · 陇县固关镇环境卫生「流动红旗」积分模式",
+          "en": "Reporting intern · A community sanitation initiative in Guguan",
+          "url": "https://mp.weixin.qq.com/s/4lsGp5tJ1wcgLKL631F2_w"
         }
       ]
     },
@@ -585,46 +626,39 @@
       "category": "media",
       "zh": {
         "title": "信息的版面",
-        "subtitle": "公益长图、海报与图文排版",
-        "role": "平面设计 / 图文编辑",
+        "subtitle": "校园防谣长图与活动海报",
+        "role": "公益长图 / 海报设计",
         "event": "华商网 · 校园传播",
-        "intro": "读者滑过一张长图时，哪一句话能让人停下来？在校园主题的宣传图和公众号推文里，我尝试用标题、插图和留白安排阅读顺序。",
+        "intro": "一张长图里有许多信息，读者却常常只停留几秒。我尝试用醒目的标题吸引视线，再把辨别谣言的方法拆成能逐条读懂的提示。",
         "sections": [
           {
-            "heading": "从一张海报到一篇推文",
-            "body": "我用 AI 工具和 Canva 参与制作华商网公益宣传长图。换到公众号里，还得考虑段落的长度、配图的位置，以及读者在手机上一次能看到多少内容。"
+            "heading": "让读者知道下一步能做什么",
+            "body": "在华商网的校园防谣宣传项目中，我用 AI 工具和 Canva 参与制作长图。排版时，我把自己放在手机屏幕前看一遍，检查每次滑动后，标题和它解释的内容还能不能一起读到。"
           }
         ],
-        "linkText": "查看华商网报道"
+        "linkText": "华商网 · 抵制网络谣言，守护清朗校园"
       },
       "en": {
         "title": "Designing for clarity",
-        "subtitle": "Posters and editorial design",
-        "role": "Graphic design / Editorial",
+        "subtitle": "Campus posters and infographics",
+        "role": "Graphic design",
         "event": "HSW · Campus media",
-        "intro": "What makes someone stop scrolling? I use headlines, illustrations and space to sequence a poster or a long-form post.",
+        "intro": "A reader might spend only a few seconds on an infographic. I used a clear headline and short steps to explain how to spot a rumor.",
         "sections": [
           {
-            "heading": "From poster to article",
-            "body": "I used AI tools and Canva for a public information campaign with HSW. For WeChat articles, I also planned paragraph length, illustration placement and the rhythm of a phone screen."
+            "heading": "A guide that works on a phone",
+            "body": "I used AI tools and Canva for a campus campaign with HSW. I checked the layout on my phone to see whether a heading and its explanation stayed together as I scrolled."
           }
         ],
-        "linkText": "View coverage"
+        "linkText": "HSW · A campus guide to spotting online rumors"
       },
       "link": "https://zhengqi.hsw.cn/system/2026/0709/1802885.shtml",
       "images": [
         "work/design.png",
-        "media/sheet-14.jpg",
-        "media/sheet-15.jpg"
+        "media/sheet-14.jpg"
       ],
       "files": [],
-      "links": [
-        {
-          "zh": "图文排版",
-          "en": "WeChat article",
-          "url": "https://mp.weixin.qq.com/s/bA5eQVGm1GIBh3e6K_iCqA"
-        }
-      ]
+      "links": []
     },
     {
       "id": "writing",
@@ -636,6 +670,10 @@
         "event": "公众号 · 小红书 · 抖音",
         "intro": "在社交平台写第一句话，在活动方案里列执行步骤，在微电影脚本里安排镜头。这几种写作，都要先想清楚谁会读，读完要做什么。",
         "sections": [
+          {
+            "heading": "在活动前后写两种稿子",
+            "body": "写 521 招生发布会预告，我先想学生关心什么、当天可以看到什么。写「种子放映」回顾时，我又回到那场自己主持过的路演，试着给没来现场的读者还原台上的对话。"
+          },
           {
             "heading": "写给手机屏幕",
             "body": "小红书与抖音文案累计阅读 12 万次以上，公众号文案累计阅读 2 万次以上。短内容要尽快交代读者关心的问题，长文要把信息按顺序铺开。"
@@ -655,6 +693,10 @@
         "intro": "An opening line, an event plan and a film script ask different things of their readers. I start by asking who is reading and what they need next.",
         "sections": [
           {
+            "heading": "Before and after an event",
+            "body": "For the admissions preview I thought about what prospective students wanted to see. For the campus screening recap I revisited a conversation I had hosted and tried to bring it to readers who missed the event."
+          },
+          {
             "heading": "Writing for mobile",
             "body": "My copy reached 120,000+ reads across RedNote and Douyin, and 20,000+ on WeChat. A short post starts with a question. A long article needs a sequence."
           },
@@ -673,14 +715,19 @@
       "files": [],
       "links": [
         {
-          "zh": "公众号作品 01",
-          "en": "WeChat 01",
-          "url": "https://mp.weixin.qq.com/s/uGN8Sz7jz9hcAHWjOzPW4A"
+          "zh": "撰文 · 第五届源点西部电影展「种子放映」高校路演回顾",
+          "en": "Writer · Campus screening tour at Xi’an Eurasia University",
+          "url": "https://mp.weixin.qq.com/s/Ag3FFDprF152UtxSyyNobA"
         },
         {
-          "zh": "公众号作品 02",
-          "en": "WeChat 02",
-          "url": "https://mp.weixin.qq.com/s/KwZNgNARTq-kgIF7KsWeBA"
+          "zh": "撰文 · 521 赴光影之约｜广播电视编导专业招生发布会即将启幕",
+          "en": "Writer · Introducing the Film and TV Directing program",
+          "url": "https://mp.weixin.qq.com/s/bA5eQVGm1GIBh3e6K_iCqA"
+        },
+        {
+          "zh": "联合撰文 · 笑点即热点：当脱口秀走进传媒课堂",
+          "en": "Co-writer · Stand-up comedy in the media classroom",
+          "url": "https://mp.weixin.qq.com/s/uGN8Sz7jz9hcAHWjOzPW4A"
         }
       ]
     },
@@ -741,7 +788,7 @@
     "letters": "把今天冒出来的一个小念头，做成明天能上手试的原型。\n带上相机去现场，多听一个人的故事。\n明天再找一个人，看看他会怎样用我做的东西。",
     "workTitle": "精选作品",
     "mediaTitle": "传媒作品",
-    "notesTitle": "项目手记",
+    "notesTitle": "实践与成长",
     "ideasTitle": "灵感实验室",
     "aboutTitle": "关于我",
     "greeting": "你好，我是李思雨。",
@@ -754,21 +801,7 @@
     "contactTitle": "一起做点有趣的事。",
     "contact": "想聊产品、拍摄，或一起策划一场活动，欢迎写信给我。",
     "thanks": "谢谢你看到这里",
-    "message": "翻相册时，我最喜欢的常常是那些平凡的日子。也给今天的你，留一张照片吧。",
-    "notes": {
-      "film": {
-        "title": "三天时间，和两个孩子一起完成一部短片",
-        "body": "一分半钟的片长，三天时间，两位小学生。接到乡村支教的创作任务时，我最想保住的，是孩子们讲故事时自己的想法。\n\n我们从故事和分镜开始。画面一张张生成，同一个角色到了下个镜头，长相就可能变了。我反复调整提示词，把需要延续的特征写清楚。最后再用剪辑把这些镜头连起来，让孩子们的故事从头讲到尾。"
-      },
-      "community": {
-        "title": "五十人的社群，第一句话怎么说？",
-        "body": "在群里发一段自我介绍，很容易被后面的消息盖住。做网易小蜜蜂社群组长时，我给每位创作者留了一张名片，让大家先逛逛彼此的自画像，也可以投出一票。\n\n认识之后，作品也需要得到回应。于是我把作品打卡单独放在一面墙上，让成员可以点赞，到截止时间再揭晓榜单。这次活动有约 50 人参与，产生了 50 多次投票互动。"
-      },
-      "social": {
-        "title": "从完播率回看一次剪辑",
-        "body": "做「石头如是说」这个账号，我关心两个不同的问题。考公考研的选题有没有被目标读者看到？点进来的人，又有没有把视频看完？\n\n我把垂类内容的播放占比和平均完播率放在一起看，前者提醒我检查选题，后者让我回去重新看剪辑。累计发出 200 多条内容后，垂类播放占比提升了 40%，平均完播率提升了 32%。"
-      }
-    }
+    "message": "翻相册时，我最喜欢的常常是那些平凡的日子。也给今天的你，留一张照片吧。"
   },
   "en": {
     "headline": "Stay curious.\nMake it real.",
@@ -777,7 +810,7 @@
     "letters": "Try turning one small question into a working prototype.\nPick up the camera. Listen to one more story.\nTake a first draft outside and see who uses it.",
     "workTitle": "Selected work",
     "mediaTitle": "Media & storytelling",
-    "notesTitle": "Field notes",
+    "notesTitle": "Experience & reflections",
     "ideasTitle": "Little experiments",
     "aboutTitle": "About me",
     "greeting": "Hi, I’m Siyu Li.",
@@ -790,20 +823,296 @@
     "contactTitle": "Let’s make something.",
     "contact": "For a product idea, a shoot or a conversation, write to me.",
     "thanks": "Thanks for stopping by!",
-    "message": "My favorite photos are often of ordinary days. Take one to remember today.",
-    "notes": {
-      "film": {
-        "title": "A film in three days, with two young directors",
-        "body": "We had three days and ninety seconds of screen time. My two collaborators were primary school pupils. I wanted their ideas to survive every step from a conversation to the final cut.\n\nWe started with the story and storyboard. The same character could look different from one shot to the next, so I revised prompts around the features that needed to stay consistent. Editing brought the images back to the children’s story."
+    "message": "My favorite photos are often of ordinary days. Take one to remember today."
+  },
+  "experiences": [
+    {
+      "id": "asus",
+      "group": "internships",
+      "period": "2026.09 – 至今",
+      "project": "",
+      "zh": {
+        "title": "华硕电脑",
+        "role": "品牌宣传实习生",
+        "scene": "我和 5 位小红书创作者沟通产品体验，也联系了陕西、上海、浙江等地的 20 多所高校，推进 AI 黑客松的校园合作。",
+        "reflection": "同一场活动，老师关心怎么组织，学生想知道能做出什么，创作者得先找到自己愿意讲的角度。现在写合作邀请，我会先想收件人最想问的那一句。"
       },
-      "community": {
-        "title": "How do you break the ice for fifty people?",
-        "body": "A first introduction in a group chat is quickly buried. For the NetEase creator group, I made a wall of profile cards so that people could meet by looking around and voting.\n\nA second wall gave their work a place of its own. Likes arrived throughout the activity, and rankings were revealed at the deadline. About fifty members took part in more than fifty votes."
+      "en": {
+        "title": "ASUS",
+        "role": "Brand communications intern",
+        "scene": "I worked with five RedNote creators and reached out to more than 20 universities across Shaanxi, Shanghai and Zhejiang for campus AI events.",
+        "reflection": "Teachers asked about logistics, students wanted to know what they could build, and creators needed an angle they cared about. Now I start an invitation with the question its reader is likely to ask."
+      }
+    },
+    {
+      "id": "beichen",
+      "group": "internships",
+      "period": "2026.08 – 2026.09",
+      "project": "hermes",
+      "zh": {
+        "title": "北辰青年科技有限公司",
+        "role": "AI 项目实习生 / 项目组长",
+        "scene": "我带着 30 人的线上团队开了 8 次推进会，一起交付了 4 项 AI 作品。",
+        "reflection": "大家说的「做完了」，有时指界面画好了，有时指已经能演示了。这段经历让我养成一个习惯，分工时就把最后要演示的那一步说清楚。"
       },
-      "social": {
-        "title": "What completion rates taught me about editing",
-        "body": "The topic gets a viewer to stop. The edit gives them a reason to stay. For Shitou, I looked at how much of our traffic went to study-related posts and how many people watched through the end.\n\nThose numbers led me back to topic choice and editing. Across more than two hundred posts, the share of niche views rose 40% and average completion rose 32%."
+      "en": {
+        "title": "Beichen Youth",
+        "role": "AI project intern / Team lead",
+        "scene": "I led a remote team of 30 through eight progress meetings and four AI projects.",
+        "reflection": "“Done” could mean a finished screen or a working demo. I learned to spell out what we wanted to show at the end before dividing up the work."
+      }
+    },
+    {
+      "id": "festival",
+      "group": "internships",
+      "period": "2026.03 – 2026.06",
+      "project": "video",
+      "zh": {
+        "title": "第五届源点西部电影展",
+        "role": "西安辰硕影业 · 影展实习生 / 路演主持",
+        "scene": "在欧亚学院的「种子放映」现场，我拿着话筒主持，结束后又写了路演回顾。到了《喀斯特迷雾》的映后见面会，我站在镜头后面拍摄。",
+        "reflection": "做主持时，我得听出哪句话值得追问。拍照时，我会在发言的人停下来后多等一会儿，看看观众的反应。同一个现场，换个位置就能看见另一半故事。"
+      },
+      "en": {
+        "title": "5th Origin Western Film Festival",
+        "role": "Festival intern / Screening host",
+        "scene": "I hosted a campus screening at Xi’an Eurasia University and wrote the recap. At the Q&A for Lost in Karst, I was behind the camera.",
+        "reflection": "Hosting taught me to listen for a follow-up. Photography taught me to hold the frame after a speaker paused and watch the audience. Switching places showed me the other half of the story."
+      }
+    },
+    {
+      "id": "longxian",
+      "group": "internships",
+      "period": "2025.08 – 2026.03",
+      "project": "video",
+      "zh": {
+        "title": "陇县融媒体中心",
+        "role": "实习记者",
+        "scene": "我参与了人物访谈、节前食品安全检查等报道，独立拍摄、剪辑了 20 多条视频，也跟过多机位直播。",
+        "reflection": "剪一条新闻时，我会把文稿和画面放在一起看。比如说到食品安全检查，观众能不能看清工作人员到底查了什么？这个问题也改变了我出门拍摄前列镜头清单的方式。"
+      },
+      "en": {
+        "title": "Longxian Media Center",
+        "role": "Reporting intern",
+        "scene": "I covered interviews and food safety inspections, filmed and edited more than 20 videos, and worked on live broadcasts.",
+        "reflection": "I started reading my script against the footage. Could someone actually see what an inspector was checking? That question changed how I plan a shot list before I leave."
+      }
+    },
+    {
+      "id": "waytoagi",
+      "group": "practice",
+      "period": "2026.10",
+      "project": "detective",
+      "zh": {
+        "title": "WaytoAGI 西安站",
+        "role": "「侦探社」与「拾迹」产品策划",
+        "scene": "我用「侦探社」查证快讯，用「拾迹」追溯旧物。测试侦探社的 25 条样本里，有 5 条没有下结论。",
+        "reflection": "查不到确切答案时，界面上最有用的内容可能是一条线索，比如请用户补拍旧物背面的字。做完这两个项目，我学会了给不确定的结果也设计下一步。"
+      },
+      "en": {
+        "title": "WaytoAGI Xi’an",
+        "role": "Product designer, Detective Agency and Shiji",
+        "scene": "I built tools for checking claims and tracing objects. Five of 25 test cases in the fact-checking project remained inconclusive.",
+        "reflection": "When evidence is thin, asking for a picture of an inscription can help more than a guess. I learned to design a useful next step for uncertain results."
+      }
+    },
+    {
+      "id": "community",
+      "group": "practice",
+      "period": "2026.09 – 2026.10",
+      "project": "community",
+      "zh": {
+        "title": "网易小蜜蜂",
+        "role": "社群组长 / 活动站开发",
+        "scene": "在群里发一段自我介绍，很快就被后面的消息盖住了。我给创作者做了一面名片墙，后来又加上作品打卡和投票，约 50 位成员参与。",
+        "reflection": "一张名片让人知道群里有谁，一次点赞让发作品的人知道有人看过。做完小站，我开始把群里那些很轻的回应也当作产品反馈。"
+      },
+      "en": {
+        "title": "NetEase Little Bee",
+        "role": "Community lead / Developer",
+        "scene": "Introductions disappeared quickly in the chat. I built a wall of profile cards, then added work check-ins and voting. About 50 members took part.",
+        "reflection": "A card helps someone find a peer. A like tells a creator their work was seen. I learned to pay attention to these small signals when designing for a community."
+      }
+    },
+    {
+      "id": "film",
+      "group": "practice",
+      "period": "2026.09",
+      "project": "film",
+      "zh": {
+        "title": "华硕 e 创乡村支教",
+        "role": "《心上的诗，脚下的国》联合导演",
+        "scene": "三天时间，我和两位小学生把一首童诗做成了 90 秒的 AI 短片。我们一起想故事、画分镜，再调整画面里反复出现的角色。",
+        "reflection": "在许多张都很漂亮的画面里，挑哪一张？我最想留下的，是孩子们读到那句诗时脑海里的样子。和他们一起创作，让我更懂得什么时候该把选择权交还给讲故事的人。"
+      },
+      "en": {
+        "title": "ASUS rural education program",
+        "role": "Volunteer co-director",
+        "scene": "Two primary school pupils and I turned a poem into a 90-second AI short in three days. We planned shots and worked on recurring characters together.",
+        "reflection": "Of all the beautiful images, which should we keep? I wanted the one the children imagined when they read their poem. I learned when to hand the choice back to the storytellers."
+      }
+    },
+    {
+      "id": "yida",
+      "group": "practice",
+      "period": "2026",
+      "project": "yida",
+      "zh": {
+        "title": "开元造物 · 西安 AI 黑客松",
+        "role": "易搭 YIDA / 产品发起人",
+        "scene": "我把「今天穿什么」这个每天都会遇到的问题带到赛场。团队把五种玩法接到同一套推荐规则上，每轮给出四套衣柜里真的能找出来的搭配。",
+        "reflection": "做搭配页时，我发现一张好看的效果图很难替人做决定。衣服是不是自己的、现在能不能穿出门，才决定了这条推荐有没有用。"
+      },
+      "en": {
+        "title": "Xi’an AI Hackathon",
+        "role": "YIDA / Product initiator",
+        "scene": "We connected five ways of choosing outfits to one recommendation system. Each round suggests four looks from clothes the user owns.",
+        "reflection": "A lovely picture still leaves a decision to make. What matters on a busy morning is whether the clothes are yours and you can walk out in them."
+      }
+    },
+    {
+      "id": "xianyang",
+      "group": "practice",
+      "period": "2026",
+      "project": "xianyang",
+      "zh": {
+        "title": "西客松 · XIHACK",
+        "role": "弦养 / 产品设计与前端 UI",
+        "scene": "我们做了一个跟练八段锦的原型，动作到位时响起琴声。团队用 6,039 帧数据标定动作判定，我负责把识别结果变成练习时看得懂的反馈。",
+        "reflection": "人在抬手、转身的时候，很难一直盯着屏幕读提示。我开始在设计前先做一遍用户要做的动作，看看当时还能腾出哪些注意力。"
+      },
+      "en": {
+        "title": "XIHACK",
+        "role": "Xianyang / Product and UI design",
+        "scene": "Our Baduanjin prototype responds with sound when a movement is complete. We calibrated it on 6,039 frames, and I designed the feedback.",
+        "reflection": "It is hard to read instructions while turning or raising your arms. I now try the physical task first to see how much attention someone can spare."
+      }
+    },
+    {
+      "id": "linkmind",
+      "group": "practice",
+      "period": "2026",
+      "project": "linkmind",
+      "zh": {
+        "title": "TRAE.ai 全国大学生创造力大赛",
+        "role": "知心 LinkMind / 产品发起人",
+        "scene": "为了把关系记忆助手做进 48 小时的赛程，我组织了 6 轮需求评审，记录了 39 项产品决策。",
+        "reflection": "两条记忆互相矛盾时，该替用户选一条，还是把出处摆出来请他确认？这些具体问题让我学会把「值得信任」写成一条条能验收的要求。"
+      },
+      "en": {
+        "title": "TRAE.ai student creativity competition",
+        "role": "LinkMind / Product initiator",
+        "scene": "I led six reviews and recorded 39 product decisions to scope a personal memory assistant for a 48-hour competition.",
+        "reflection": "If two memories disagree, should the app choose or ask the user to compare sources? These questions helped me turn trust into requirements we could test."
+      }
+    },
+    {
+      "id": "chinamate",
+      "group": "practice",
+      "period": "2026",
+      "project": "chinamate",
+      "zh": {
+        "title": "知乎黑客松",
+        "role": "华伴 ChinaMate / 产品发起人",
+        "scene": "我把来华留学生要准备的录取、签证、住宿、交通等事项，整理成 11 个任务模板和一份 30 天的行前计划。",
+        "reflection": "一件事推迟，后面的安排也会跟着变。画完任务之间的依赖关系，我才知道先把哪件事讲清楚，能让第一次来中国的学生少走弯路。"
+      },
+      "en": {
+        "title": "Zhihu Hackathon",
+        "role": "ChinaMate / Product initiator",
+        "scene": "I turned admission, visa, housing and travel preparations into eleven task templates and a 30-day plan for international students.",
+        "reflection": "One delay can change an entire itinerary. Mapping the dependencies showed me which task to explain first to a student moving to China."
+      }
+    },
+    {
+      "id": "social",
+      "group": "practice",
+      "period": "持续更新",
+      "project": "social",
+      "zh": {
+        "title": "石头如是说与 @LIU 六拾一",
+        "role": "新媒体运营 / 个人创作",
+        "scene": "一边是考公考研内容，一边是自己的图文日记。我在三个平台发布了 200 多条知识类内容，也在个人账号记录学习和生活。",
+        "reflection": "做知识类视频，我会顺着完播率回去看哪一段讲得太绕。写日记时，我更愿意留住一次坐公交车的细节。换一个读者，判断一段话该不该留的标准也变了。"
+      },
+      "en": {
+        "title": "Shitou and @LIU",
+        "role": "Channel operations / Personal writing",
+        "scene": "I published over 200 educational posts across three platforms while keeping a photo journal of my own.",
+        "reflection": "For an exam-prep video I use completion rates to revisit a confusing edit. In a journal I might linger on a bus ride. Who I write for changes what I keep."
+      }
+    },
+    {
+      "id": "huawei",
+      "group": "events",
+      "period": "2026",
+      "project": "",
+      "zh": {
+        "title": "INSPIRE 华为云创想者大会",
+        "role": "大会助力星 / 嘉宾接待",
+        "scene": "在千人峰会和技术展区，我接待了来自不同国家的嘉宾，也参与了展区技术讲解。",
+        "reflection": "面对同一个展项，有人赶着找下一场演讲，有人想多了解一项技术。我学会先问清楚对方想看什么，再决定这段介绍要讲多长。"
+      },
+      "en": {
+        "title": "Huawei Cloud INSPIRE",
+        "role": "Guest services / Technology exhibits",
+        "scene": "I welcomed international guests at the summit and explained exhibits in the technology area.",
+        "reflection": "Some visitors needed the next talk, others wanted to explore a technology in depth. I learned to ask what brought them there before deciding how much to explain."
+      }
+    },
+    {
+      "id": "yabuli",
+      "group": "events",
+      "period": "2026",
+      "project": "photo",
+      "zh": {
+        "title": "第 20 届亚布力企业家论坛",
+        "role": "拍摄组志愿者",
+        "scene": "连续三天跟拍参会嘉宾，从读议程、选机位，到在人群中跟上行程，现场几乎没有重拍的机会。",
+        "reflection": "我开始把日程表当作另一种分镜。提前想好人会从哪里进、在哪里停，等到真正举起相机时，才有余力去看一个眼神或一次握手。"
+      },
+      "en": {
+        "title": "20th Yabuli Entrepreneurs Forum",
+        "role": "Event photographer",
+        "scene": "I followed guests for three days, planning positions and keeping up with a changing schedule.",
+        "reflection": "I began to read the agenda as a storyboard. Anticipating entrances and pauses left me free to catch a glance or a handshake."
+      }
+    },
+    {
+      "id": "fbif",
+      "group": "events",
+      "period": "2026",
+      "project": "",
+      "zh": {
+        "title": "FBIF 食品饮料创新论坛",
+        "role": "展会志愿者 / 现场摄影",
+        "scene": "我负责迈胜、养乐多的企业嘉宾对接，也在展会上拍摄。活动结束后，我把自己的面试经历和现场见闻写成了两篇笔记。",
+        "reflection": "写给下一位志愿者时，我才发现最值得记下来的，往往是自己出发前最拿不准的事。面试怎么分组、到了现场做什么，写具体才帮得上忙。"
+      },
+      "en": {
+        "title": "FBIF Food & Beverage Innovation Forum",
+        "role": "Guest liaison / Photographer",
+        "scene": "I assisted guests from two companies, photographed the exhibition and wrote about the interview and the event afterwards.",
+        "reflection": "Writing for future volunteers reminded me what I had wanted to know before going. How did the interview work, and what would a shift involve? The details made the posts useful."
+      }
+    },
+    {
+      "id": "cnad",
+      "group": "events",
+      "period": "2026",
+      "project": "",
+      "zh": {
+        "title": "SKT-CNAD 学术十项全能",
+        "role": "赛事志愿者 / 评委对接",
+        "scene": "从赛前熟悉场地和流程，到项目路演时对接外籍评委，我需要和不同岗位的伙伴一起把时间衔接好。",
+        "reflection": "自己知道下一步去哪儿，和让第一次来的人也能顺利找到路，是两件事。这次经历让我习惯从参加者的视角重新走一遍流程。"
+      },
+      "en": {
+        "title": "SKT-CNAD Academic Decathlon",
+        "role": "Volunteer / Judge liaison",
+        "scene": "I learned the venue and schedule before the competition, then coordinated with visiting judges during the presentations.",
+        "reflection": "Knowing where to go myself was only the first step. I learned to walk the route again as someone arriving for the first time."
       }
     }
-  }
+  ]
 }
