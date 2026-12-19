@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": 1797682878461,
+  "updated": 1797687388758,
   "email": "2660906814@qq.com",
   "github": "https://github.com/0207-hcy",
   "resume": "./resume.pdf",
@@ -124,7 +124,7 @@
             "body": "我主持六轮需求评审，记录 39 项决策，确定 12 项优先功能与 13 项验收标准，最终交付包含 10 张页面示意的 16 页产品需求文档。"
           }
         ],
-        "linkText": "在 GitHub 查看（需访问权限）"
+        "linkText": "在 GitHub 查看"
       },
       "en": {
         "title": "LinkMind",
@@ -142,7 +142,7 @@
             "body": "I led six reviews and documented 39 decisions. We agreed on 12 essential features and 13 acceptance criteria. My 16-page requirements document included 10 screen designs."
           }
         ],
-        "linkText": "View on GitHub (access required)"
+        "linkText": "View on GitHub"
       },
       "link": "https://github.com/0207-hcy/linkmind-ai",
       "images": [],
@@ -168,7 +168,7 @@
             "body": "规则决定任务是否适用、先做哪项，AI 负责解释和翻译材料。我设计了七个英文移动端页面，为界面、业务规则和 AI 输出分别制定验收方案。"
           }
         ],
-        "linkText": "在 GitHub 查看（需访问权限）"
+        "linkText": "在 GitHub 查看"
       },
       "en": {
         "title": "ChinaMate",
@@ -186,7 +186,7 @@
             "body": "Rules decide which tasks apply and in what order. AI explains and translates documents. I designed seven mobile screens in English and specified checks for the interface, rules and AI responses."
           }
         ],
-        "linkText": "View on GitHub (access required)"
+        "linkText": "View on GitHub"
       },
       "link": "https://github.com/0207-hcy/chinamate",
       "images": [],
